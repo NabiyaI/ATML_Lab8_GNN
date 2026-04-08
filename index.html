@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GNN Graph Representation</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="overlay"></div>
+    <div class="container">
+        <header>
+            <h1>GNN Social Network Representation</h1>
+            <p>Advanced Topics in Machine Learning - Lab 8</p>
+        </header>
+        
+        <main>
+            <section class="card glass-card">
+                <h2>1. Problem Overview</h2>
+                <p>We consider a social network with 5 users. The nodes represent users, and the edges represent their friendships. Node features include normalized age, and edge features represent relationship strength.</p>
+                <div class="image-container">
+                    <img src="graph.png" alt="Social Network Graph" class="graph-image">
+                </div>
+            </section>
+
+            <section class="matrices-section">
+                <h2>2. Graph Matrices</h2>
+                <div class="matrices-grid" id="matrices-container">
+                    <!-- Matrices will be injected here via JS -->
+                </div>
+            </section>
+            
+            <section class="card glass-card">
+                <h2>3. GCN Node Embeddings</h2>
+                <p>Output embeddings from the PyTorch Geometric Graph Convolutional Network (GCN) layer.</p>
+                <div class="table-responsive">
+                    <table id="embeddings-table">
+                        <thead>
+                            <tr>
+                                <th>Node ID</th>
+                                <th>User</th>
+                                <th>Input Feature (Age)</th>
+                                <th>Embedding Dims</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Embeddings will be injected here via JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>Prepared for ATML Lab 8 • Submitter: Nabiya Inamdar</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
